@@ -10,11 +10,11 @@ interface SnowflakePaletteItem {
 }
 
 const SNOWFLAKE_PALETTE: SnowflakePaletteItem[] = [
-  { stroke: "#C5D5E5", halo: "rgba(155, 178, 202, 0.42)" }, // Soft silver
-  { stroke: "#DCEAF5", halo: "rgba(162, 188, 214, 0.45)" }, // Icy blue
-  { stroke: "#D1D5DB", halo: "rgba(156, 163, 175, 0.35)" }, // Light grey
-  { stroke: "#E5E7EB", halo: "rgba(168, 182, 198, 0.42)" }, // Pale grey
-  { stroke: "#FFFFFF", halo: "rgba(168, 190, 214, 0.55)" }, // Soft white with frosty edge
+  { stroke: "#BDD6EC", halo: "rgba(162, 192, 218, 0.18)" }, // Very soft sky tint
+  { stroke: "#C9DDF0", halo: "rgba(174, 200, 224, 0.16)" }, // Whisper ice blue
+  { stroke: "#D4E4F3", halo: "rgba(182, 206, 228, 0.16)" }, // Pale frost blue
+  { stroke: "#C9D6E2", halo: "rgba(170, 186, 202, 0.14)" }, // Light silver mist
+  { stroke: "#D9E6F2", halo: "rgba(180, 204, 224, 0.18)" }, // Soft pearl frost
 ];
 
 const SPRITE_SIZE = 64;
@@ -134,9 +134,9 @@ function createSnowflakeSprites(): HTMLCanvasElement[] {
       ctx.lineCap = "round";
       ctx.lineJoin = "round";
 
-      // Draw frosty hairline halo first so pale/white flakes stay visible on white backgrounds
+      // Draw frosty hairline halo first so flakes stand out cleanly on white backgrounds
       ctx.strokeStyle = palette.halo;
-      ctx.lineWidth = 4.6;
+      ctx.lineWidth = 5.2;
       for (let arm = 0; arm < 6; arm++) {
         ctx.save();
         ctx.rotate((arm * Math.PI) / 3);
@@ -146,7 +146,7 @@ function createSnowflakeSprites(): HTMLCanvasElement[] {
 
       // Draw crisp winter-colored snowflake core
       ctx.strokeStyle = palette.stroke;
-      ctx.lineWidth = 2.8;
+      ctx.lineWidth = 3.2;
       for (let arm = 0; arm < 6; arm++) {
         ctx.save();
         ctx.rotate((arm * Math.PI) / 3);
@@ -156,7 +156,7 @@ function createSnowflakeSprites(): HTMLCanvasElement[] {
 
       // Subtle crystalline center core
       ctx.beginPath();
-      ctx.arc(0, 0, 2.2, 0, Math.PI * 2);
+      ctx.arc(0, 0, 2.6, 0, Math.PI * 2);
       ctx.fillStyle = palette.stroke;
       ctx.fill();
 
@@ -201,9 +201,9 @@ const SNOWFALL_STYLE: React.CSSProperties = {
 
 const SNOWFLAKE_SPEED: [number, number] = [0.5, 1.8];
 const SNOWFLAKE_WIND: [number, number] = [-0.5, 1.0];
-const SNOWFLAKE_OPACITY: [number, number] = [0.35, 0.85];
+const SNOWFLAKE_OPACITY: [number, number] = [0.4, 0.78];
 const SNOWFLAKE_ROTATION_SPEED: [number, number] = [-1.0, 1.0];
-const SNOWFLAKE_RADIUS: [number, number] = [7, 15];
+const SNOWFLAKE_RADIUS: [number, number] = [12, 24];
 
 function CornerPineSprig({
   className,
@@ -362,7 +362,7 @@ export default function ChristmasBackground() {
     return createSnowflakeSprites();
   }, [isClient, prefersReducedMotion]);
 
-  const snowflakeCount = isMobile ? 48 : 85;
+  const snowflakeCount = isMobile ? 26 : 45;
 
   if (!isClient) {
     return null;
