@@ -12,10 +12,12 @@ import Services from "@/components/sections/Services";
 import Footer from "@/components/Footer";
 import ClientsSection from "@/components/expertise/ClientsSection";
 import ShowReel from "@/components/work/ShowReel";
+import ChristmasBackground from "@/components/christmas/ChristmasBackground";
 
 export default function Home() {
   return (
-    <main>
+    <main className="relative">
+      <ChristmasBackground />
       <Hero />
       <div id="next-section">
         {/* Desktop */}

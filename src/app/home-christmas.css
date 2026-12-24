@@ -1,0 +1,58 @@
+/* Homepage-only subtle winter decorative animations */
+
+@keyframes christmas-sway {
+  0%,
+  100% {
+    transform: rotate(-2.5deg);
+  }
+  50% {
+    transform: rotate(2.5deg);
+  }
+}
+
+@keyframes christmas-twinkle {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 0.78;
+    transform: scale(1.06);
+  }
+}
+
+.christmas-sway {
+  transform-origin: top center;
+  animation: christmas-sway 7.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+.christmas-sway-delayed {
+  transform-origin: top center;
+  animation: christmas-sway 9s ease-in-out -3.2s infinite;
+  will-change: transform;
+}
+
+.christmas-twinkle {
+  transform-origin: center;
+  animation: christmas-twinkle 4.8s ease-in-out infinite;
+  will-change: opacity, transform;
+}
+
+.christmas-twinkle-delayed {
+  transform-origin: center;
+  animation: christmas-twinkle 5.8s ease-in-out -2.4s infinite;
+  will-change: opacity, transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .christmas-sway,
+  .christmas-sway-delayed,
+  .christmas-twinkle,
+  .christmas-twinkle-delayed {
+    animation: none !important;
+    transform: none !important;
+    opacity: 0.45 !important;
+  }
+}
