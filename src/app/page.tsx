@@ -16,7 +16,7 @@ import ChristmasBackground from "@/components/christmas/ChristmasBackground";
 
 export default function Home() {
   return (
-    <main className="relative">
+    <main className="relative overflow-x-clip">
       <ChristmasBackground />
       <Hero />
       <div id="next-section">

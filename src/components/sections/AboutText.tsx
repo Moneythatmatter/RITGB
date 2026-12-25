@@ -38,10 +38,10 @@ export default function AboutText() {
   return (
     <section
       ref={sectionRef}
-      className="bg-white flex flex-col items-center py-32.5 md:pt-60 md:pb-60 px-8"
+      className="bg-white flex flex-col items-center py-32.5 md:pt-60 md:pb-60 px-6 sm:px-8 overflow-x-clip"
     >
       {/* Label */}
-      <p className="text-[10px] md:text-xs tracking-[0.14em] md:tracking-[0.2em] whitespace-nowrap uppercase text-black mb-4 md:mb-12">
+      <p className="text-[10px] md:text-xs tracking-[0.14em] md:tracking-[0.2em] text-center max-w-full lg:whitespace-nowrap uppercase text-black mb-4 md:mb-12">
         Ray Impact Trinity Global Business: Full-Service Digital Growth Agency
       </p>
 

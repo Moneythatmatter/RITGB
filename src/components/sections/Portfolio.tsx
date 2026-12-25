@@ -27,7 +27,7 @@ export default function Portfolio() {
   );
 
   return (
-    <section ref={sectionRef} className="bg-[#f0eeea]">
+    <section ref={sectionRef} className="bg-[#f0eeea] overflow-x-clip">
       <div className="pt-37.5 pb-30 md:py-0 md:py-0">
         <p className="font-[Arial] text-xs tracking-widest uppercase text-black mb-12.5 md:mb-16 px-8 md:px-27.75 md:pt-24">
           Portfolio Section
@@ -36,7 +36,7 @@ export default function Portfolio() {
         {/* Headline */}
         <div className="md:pb-24 px-4 md:px-27.75">
           <div className="overflow-hidden">
-            <h2 className="portfolio-line font-(family-name:--font-right-grotesk) text-[8vw] md:text-[4vw] font-black leading-none tracking-[-0.02em] whitespace-nowrap uppercase text-center">
+            <h2 className="portfolio-line font-(family-name:--font-right-grotesk) text-[8vw] md:text-[4vw] font-black leading-none tracking-[-0.02em] sm:whitespace-nowrap uppercase text-center">
               Proof We Didn’t Just <br /> Watch Marketing Podcasts
             </h2>
           </div>

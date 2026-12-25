@@ -92,7 +92,7 @@ export default function Services() {
   );
 
   return (
-    <section ref={sectionRef} className="bg-white">
+    <section ref={sectionRef} className="bg-white overflow-x-clip">
       <div className="py-16 md:py-0">
         <p className="font-[Arial] text-xs tracking-widest uppercase text-black mb-12.5 md:mb-16 px-8 md:px-27.75 md:pt-24">
           service section
@@ -101,7 +101,7 @@ export default function Services() {
         {/* Headline */}
         <div className="md:pb-24 md:pt-0 px-4 md:px-27.75">
           <div className="overflow-hidden">
-            <h2 className="font-(family-name:--font-right-grotesk) services-line font-grotesk text-[10vw] md:text-[4vw] font-black leading-none tracking-[-0.02em] whitespace-nowrap uppercase text-center">
+            <h2 className="font-(family-name:--font-right-grotesk) services-line font-grotesk text-[10vw] md:text-[4vw] font-black leading-none tracking-[-0.02em] sm:whitespace-nowrap uppercase text-center">
               Where We Cause <br /> Internet Problems
             </h2>
           </div>

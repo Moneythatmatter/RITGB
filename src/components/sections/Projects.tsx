@@ -95,7 +95,7 @@ export default function Projects() {
   return (
     <section
       ref={sectionRef}
-      className="bg-black min-h-[75svh] md:min-h-screen relative px-8 md:px-27.75 py-10 md:py-16"
+      className="bg-black min-h-[75svh] md:min-h-screen relative px-8 md:px-27.75 py-10 md:py-16 overflow-x-clip"
     >
       {/* Top row */}
       <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 mb-8 md:mb-16 overflow-hidden">
